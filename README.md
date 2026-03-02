@@ -1,9 +1,8 @@
-## Hi Coders 👋
+ Hi Coders 👋
 
-I'm Sharick actually i don't know much about programming, just the basic,
-and of the little that is know, i feel in it's momenten that prefer the 
-database more than write code, although I don't rule it out totally.
-I want to be a better developer and also be better in English.
-I like much what's related with art in special the dancing,I practice
-twice a week.
-
+I'm Sharick. I'm just getting started in programming  I know the basics,
+but I've discovered a strong interest in databases over writing code, 
+though I'm open to exploring both.
+My goals are to grow as a developer and improve my English along the way.
+Outside of tech, I'm passionate about art, especially dance  I practice twice
+a week and it's a big part of who I am.
